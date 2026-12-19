@@ -1,0 +1,59 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies and build output
+node_modules
+dist
+dist-ssr
+*.local
+coverage
+
+# Local env and worker secrets
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.wrangler/
+.cloudflare/
+.npmrc
+.netrc
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+id_ed25519*
+
+# Agent guidance and local planning
+AGENTS.md
+TODO.md
+CONTENT.md
+CLAUDE.md
+GEMINI.md
+.cursorrules
+.windsurfrules
+.aider*
+.opencode/
+.claude/
+.cursor/
+.windsurf/
+.github/copilot-instructions.md
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

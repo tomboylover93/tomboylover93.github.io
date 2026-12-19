@@ -1,0 +1,15 @@
+name = "now-playing"
+main = "src/index.js"
+compatibility_date = "2026-12-09"
+
+[vars]
+NAVIDROME_URL = "https://cachyos.tail73b37a.ts.net"
+NAVIDROME_LISTENER = "alex"
+
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "1001"
+
+  [ratelimits.simple]
+  limit = 60
+  period = 60

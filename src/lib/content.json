@@ -1,0 +1,110 @@
+{
+  "site": {
+    "name": "tomboylover93"
+  },
+  "nav": [
+    { "id": "home", "label": "Home" },
+    { "id": "about", "label": "About me" },
+    { "id": "contact", "label": "Links" },
+    { "id": "funstuff", "label": "Fun Stuff" }
+  ],
+  "home": {
+    "profileImage": "/images/pfp.png",
+    "profileAlt": "Profile picture",
+    "headline": "20 years in the can not a peep",
+    "intro": "hihi [look here](#about) for stuff about me and [here](#contact) for my social media",
+    "nowPlaying": {
+      "heading": "what i'm listening to now",
+      "idle": "nothing playing. either my navidrome server or my player apps are dead. come back later!",
+      "unavailable": "status unavailable. either my navidrome server or my player apps are dead. come back later!"
+    },
+    "likes": {
+      "heading": "songs i like",
+      "songs": [
+        {
+          "title": "Meltdown",
+          "artist": "Lunatic Calm",
+          "album": "Metropol",
+          "url": "https://music.youtube.com/watch?v=kZHg_TBdG8w",
+          "cover": "/images/favorites/cover-1.jpg"
+        },
+        {
+          "title": "Karmacoma (U.N.K.L.E. Situation)",
+          "artist": "Massive Attack, DJ Shadow, UNKLE",
+          "album": "Singles 90/98",
+          "url": "https://music.youtube.com/watch?v=putsuzN1ZC4",
+          "cover": "/images/favorites/cover-2.jpg"
+        },
+        {
+          "title": "Oblivion/Humans",
+          "artist": "Meat Beat Manifesto",
+          "album": "Actual Sounds + Voices",
+          "url": "https://music.youtube.com/watch?v=ShFVqOaQS-c",
+          "cover": "/images/favorites/cover-3.jpg"
+        },
+        {
+          "title": "Acid Again (Dub Again)",
+          "artist": "Meat Beat Manifesto, Jack Dangers",
+          "album": "Acid Again",
+          "url": "https://music.youtube.com/watch?v=72CuJfTianM",
+          "cover": "/images/favorites/cover-4.jpg"
+        }
+      ]
+    }
+  },
+  "about": {
+    "heading": "about me",
+    "paragraphs": [
+      "Hi, my name is Alex, I'm 18 (birthday January 13), Brazilian, transfem and bisexual.",
+      "I like breakbeat, jungle, drum 'n' bass, trip-hop, downtempo, acid/future jazz, big beat, IDM and industrial music. In essence I'm a sucker for British electronic music and music influenced by it. I have a [Soulseek account](#contact) with around 150GB of music in my shares if you're interested.",
+      "Some of my favorite artists of all time are Lunatic Calm, Meat Beat Manifesto, The Chemical Brothers, The Herbaliser, DJ Krush, DJ Shadow, Leftfield, Underworld, Photek, Dom & Roland and Technical Itch, in no particular order.",
+      "I also like TV shows and film, particularly of the crime drama/dark comedy kind, like The Godfather, Scarface, Goodfellas, The Sopranos and so on. Also some action on the side, like the Matrix and Jason Bourne trilogies.",
+      "I like video games too. My absolute favorite is the WipEout racing game series (it's what introduced me to big beat and eventually all the electronic music I listen to). Other than racing games I like action, action-adventure, fighting, stealth and roguelike games. [My Steam](#contact) is in the links section, you can add me there and hit me up for some Guilty Gear! I have a lot of free time on my hands ^_^"
+    ]
+  },
+  "contact": {
+    "heading": "links",
+    "links": [
+      {
+        "label": "twitter",
+        "value": "@tomboylover93",
+        "url": "https://x.com/tomboylover93"
+      },
+      {
+        "label": "bluesky",
+        "value": "tomboylover93.bsky.social",
+        "url": "https://tomboylover93.bsky.social"
+      },
+      {
+        "label": "steam",
+        "value": "tomboylover93",
+        "url": "https://steamcommunity.com/id/tomboylover93/"
+      },
+      {
+        "label": "soulseek",
+        "value": "tomboylover93",
+        "url": "",
+        "copy": true
+      }
+    ]
+  },
+  "funStuff": {
+    "heading": "fun stuff",
+    "iframeUrl": "https://kootstra-rene.github.io/enge-js/",
+    "iframeTitle": "PlayStation 1",
+    "description": [
+      "Attached is an iframe for eNGE, an experimental PS1 emulator written in pure JavaScript. I have tested this with Rage Racer and WipEout 3 (Japanese & Special Edition), and it seems to work just fine if you're using the software render version, which is what I linked. It does support controllers, but apparently only on Firefox, however the audio doesn't work there."
+    ],
+    "howToHeading": "How to use",
+    "steps": [
+      "Drag and drop your BIOS file into the black screen, and the big text that says \"eNGE\" should stop blinking red.",
+      "Drag and drop the BIN file for your game into the black screen, and it should play the PS1 startup, then load your game. For multi-BIN games, just drag and drop the biggest BIN file since that's the one with the game data and the rest are just audio tracks. The audio tracks should still work in this case, though.",
+      "Profit"
+    ]
+  },
+  "footer": {
+    "creditLabel": "background pic by ",
+    "creditName": "Nicolas Caetano",
+    "creditUrl": "https://unsplash.com/photos/a-city-street-at-night-with-neon-lights-GZIk-Sq9PGg"
+  }
+}
